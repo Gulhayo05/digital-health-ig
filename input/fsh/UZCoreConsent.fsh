@@ -71,7 +71,12 @@ Description: "Consent a patient gives in the Patient Portal to participate in a 
 * subject = Reference(Patient/example-salim)
 * date = "2026-12-09"
 * grantor = Reference(Patient/example-salim)
+* category = $consentscope#research "Research"
+* period.start = "2026-12-09"
+* regulatoryBasis = ConsentPolicyCS#uz-LRU-547
 * decision = $consent-provision-type#permit
+* provision
+  * purpose = $v3-ActReason#HRESCH
 
 Instance: example-research-consent-inactive
 InstanceOf: UZCoreConsent
@@ -83,7 +88,12 @@ Description: "The research participation consent after the patient left the volu
 * subject = Reference(Patient/example-salim)
 * date = "2026-12-09"
 * grantor = Reference(Patient/example-salim)
+* category = $consentscope#research "Research"
+* period.start = "2026-12-09"
+* regulatoryBasis = ConsentPolicyCS#uz-LRU-547
 * decision = $consent-provision-type#permit
+* provision
+  * purpose = $v3-ActReason#HRESCH
 
 Instance: example-research-consent-ineligible
 InstanceOf: UZCoreConsent
@@ -95,4 +105,9 @@ Description: "Consent a patient gives in the Patient Portal to participate in a 
 * subject = Reference(Patient/example-nodira)
 * date = "2026-12-10"
 * grantor = Reference(Patient/example-nodira)
+* category = $consentscope#research "Research"
+* period.start = "2026-12-10"
+* regulatoryBasis = ConsentPolicyCS#uz-LRU-547
 * decision = $consent-provision-type#permit
+* provision
+  * purpose = $v3-ActReason#HRESCH

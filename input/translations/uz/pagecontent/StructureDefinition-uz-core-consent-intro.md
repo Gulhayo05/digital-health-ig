@@ -21,6 +21,8 @@ Ushbu profil o'ziga xos majburiy karralilik qo'shmaydi. Yagona majburiy element 
 - qarorni aniqlashtiruvchi `provision`, uning action va purpose elementlari bilan (ikkalasi ham majburiy bog'lanishga ega).
 
 > Qaror ataylab ikkilik shaklda tuzilgan: bitta `decision` qiymati - `permit` yoki `deny`. Platforma har bir ma'lumot so'roviga ruxsat berish yoki uni rad etish uchun shu qiymatdan foydalanadi.
+>
+> Kirishni boshqarishni faqat ma'lumot almashish uchun Consent belgilaydi. Bemor ixtiyoriy tadqiqot guruhida ishtirok etish uchun ham Consent beradi; bunday tadqiqot roziliklarida `category` `research` va `provision.purpose` da `HRESCH` (sog'liqni saqlash sohasidagi tadqiqotlar) maqsadi bo'ladi, va platforma ma'lumot so'rovlariga ruxsat berish yoki rad etish uchun ulardan foydalanmaydi.
 
 ### JSON-ni bosqichma-bosqich shakllantirish
 

@@ -188,6 +188,7 @@ Alias: $v2-0916 = http://terminology.hl7.org/CodeSystem/v2-0916
 Alias: $v2-admission = http://terminology.hl7.org/CodeSystem/v2-0092
 Alias: $v3-ActCode = http://terminology.hl7.org/CodeSystem/v3-ActCode
 Alias: $v3-ActReason = http://terminology.hl7.org/CodeSystem/v3-ActReason
+Alias: $consentscope = http://terminology.hl7.org/CodeSystem/consentscope
 Alias: $v3-ActSite = http://terminology.hl7.org/CodeSystem/v3-ActSite
 Alias: $v3-Confidentiality = http://terminology.hl7.org/CodeSystem/v3-Confidentiality
 Alias: $v3-DataOperation = http://terminology.hl7.org/CodeSystem/v3-DataOperation
