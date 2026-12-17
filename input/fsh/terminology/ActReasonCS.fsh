@@ -8,6 +8,11 @@ Description: "Act reason supplement with translations in Uzbek and Russian"
   * ^designation[=].value = "управление медицинскими записями"
   * ^designation[+].language = #uz
   * ^designation[=].value = "tibbiy yozuvlarni boshqarish"
+* #HRESCH
+  * ^designation[0].language = #ru
+  * ^designation[=].value = "исследования в сфере здравоохранения"
+  * ^designation[+].language = #uz
+  * ^designation[=].value = "sog'liqni saqlash sohasidagi tadqiqotlar"
 * #HOPERAT
   * ^designation[0].language = #ru
   * ^designation[=].value = "операции с информацией в сфере здравоохранения"

@@ -21,6 +21,8 @@ This profile adds no mandatory cardinality of its own. The only required element
 - a provision narrowing the decision, with its action and purpose (both required bindings).
 
 > The decision is binary by design: one `decision` of `permit` or `deny`. The platform reads it to allow or refuse each data request.
+>
+> Only the data-sharing Consent drives access control. A patient also gives a Consent to take part in a voluntary research group; such research consents carry `category` `research` and the purpose `HRESCH` (healthcare research) in `provision.purpose`, and the platform does not use them to allow or refuse data requests.
 
 ### Building the JSON, step by step
 
