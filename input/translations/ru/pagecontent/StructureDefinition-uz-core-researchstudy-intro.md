@@ -24,7 +24,7 @@ UZ Core ResearchStudy описывает исследование, в котор
 
 ### Редакции текста согласия
 
-Каждая редакция текста согласия - отдельный DocumentReference с `type` LOINC `59284-0` «Consent Document», и он никогда не редактируется. Когда менеджер меняет текст, создаётся новый DocumentReference с `relatesTo.code` = `replaces`, который ссылается на прежний; прежний получает `status` = `superseded`, у обоих один и тот же `identifier`. `relatedArtifact` исследования ссылается на текущую редакцию; пациенты, согласившиеся с прежней редакцией, сохраняют ссылку на неё. См. [первую редакцию](DocumentReference-example-research-consent-text.html) и [текущую редакцию](DocumentReference-example-research-consent-text-v2.html).
+Каждая редакция текста согласия - отдельный DocumentReference с `type` LOINC `59284-0` «Consent Document», и он никогда не редактируется. Если текст меняется, для новой редакции создаётся новый DocumentReference с `relatesTo.code` = `replaces`, который ссылается на прежний; прежний получает `status` = `superseded`, у обоих один и тот же `identifier`. `relatedArtifact` исследования ссылается на текущую редакцию; пациенты, согласившиеся с прежней редакцией, сохраняют ссылку на неё. См. [первую редакцию](DocumentReference-example-research-consent-text.html) и [текущую редакцию](DocumentReference-example-research-consent-text-v2.html).
 
 ### Построение JSON шаг за шагом
 

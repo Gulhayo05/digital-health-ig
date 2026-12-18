@@ -137,7 +137,7 @@ Instance: example-research-consent-text
 InstanceOf: DocumentReference
 Usage: #example
 Title: "Example DocumentReference - Research Consent Text, First Wording"
-Description: "First wording of the consent to participate in a voluntary research group. It is never edited: when the manager changed the wording, a new DocumentReference replaced it and this one became superseded. Patients who agreed to this wording keep a reference to it."
+Description: "First wording of the consent to participate in a voluntary research group. It is never edited: when the wording changed, a new DocumentReference replaced it and this one became superseded. Patients who agreed to this wording keep a reference to it."
 * language = #uz
 * identifier.system = "https://terminology.dhp.uz/fhir/core/NamingSystem/research-consent-text-id"
 * identifier.value = "cardiovascular-study-consent"

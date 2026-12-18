@@ -24,7 +24,7 @@ PHR boshqaruv paneli ikkita qabul holatini qo'yadi. Menejer tadqiqotni yaratgand
 
 ### Rozilik matni tahrirlari
 
-Rozilik matnining har bir tahriri LOINC `59284-0` «Consent Document» `type` li alohida DocumentReference bo'lib, u hech qachon tahrirlanmaydi. Menejer matnni o'zgartirganda eskisiga havola qiluvchi `relatesTo.code` = `replaces` bilan yangi DocumentReference yaratiladi; eskisi `status` = `superseded` ni oladi, ikkalasida bir xil `identifier` bo'ladi. Tadqiqotning `relatedArtifact` i joriy tahrirga havola qiladi; oldingi tahrirga rozilik bergan bemorlar unga havolani saqlab qoladi. [Birinchi tahrir](DocumentReference-example-research-consent-text.html) va [joriy tahrir](DocumentReference-example-research-consent-text-v2.html) ga qarang.
+Rozilik matnining har bir tahriri LOINC `59284-0` «Consent Document» `type` li alohida DocumentReference bo'lib, u hech qachon tahrirlanmaydi. Matn o'zgarsa, yangi tahrir uchun eskisiga havola qiluvchi `relatesTo.code` = `replaces` bilan yangi DocumentReference yaratiladi; eskisi `status` = `superseded` ni oladi, ikkalasida bir xil `identifier` bo'ladi. Tadqiqotning `relatedArtifact` i joriy tahrirga havola qiladi; oldingi tahrirga rozilik bergan bemorlar unga havolani saqlab qoladi. [Birinchi tahrir](DocumentReference-example-research-consent-text.html) va [joriy tahrir](DocumentReference-example-research-consent-text-v2.html) ga qarang.
 
 ### JSON ni bosqichma-bosqich tuzish
 

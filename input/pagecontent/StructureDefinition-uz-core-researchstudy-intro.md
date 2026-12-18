@@ -22,7 +22,7 @@ The PHR administration panel sets two recruitment states. When a manager creates
 
 ### Consent text wording
 
-Each wording of the consent text is its own DocumentReference with `type` LOINC `59284-0` "Consent Document", and it is never edited. When the manager changes the wording, a new DocumentReference is created with `relatesTo.code` = `replaces` pointing to the old one; the old one gets `status` = `superseded`, and both share the same `identifier`. The study's `relatedArtifact` points to the current wording; patients who agreed to an earlier wording keep a reference to it. See the [first wording](DocumentReference-example-research-consent-text.html) and the [current wording](DocumentReference-example-research-consent-text-v2.html).
+Each wording of the consent text is its own DocumentReference with `type` LOINC `59284-0` "Consent Document", and it is never edited. If the wording changes, the new wording goes in a new DocumentReference with `relatesTo.code` = `replaces` pointing to the old one; the old one gets `status` = `superseded`, and both share the same `identifier`. The study's `relatedArtifact` points to the current wording; patients who agreed to an earlier wording keep a reference to it. See the [first wording](DocumentReference-example-research-consent-text.html) and the [current wording](DocumentReference-example-research-consent-text-v2.html).
 
 ### Building the JSON, step by step
 
