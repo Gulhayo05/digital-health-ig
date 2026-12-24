@@ -50,7 +50,7 @@ Laboratoriya do'kondan qatiq namunasini oladi va namuna raqamini, qadoqda ko'rsa
     {
       "url": "http://hl7.org/fhir/StructureDefinition/medication-manufacturingBatch",
       "extension": [
-        { "url": "assignedManufacturer", "valueReference": { "display": "\"Musaffo sut\" MChJ" } },
+        { "url": "additionalInformation", "valueString": "\"Musaffo sut\" MChJ" },
         { "url": "manufacturingDate", "valueDateTime": "2026-11-20" }
       ]
     }
@@ -63,7 +63,7 @@ Laboratoriya do'kondan qatiq namunasini oladi va namuna raqamini, qadoqda ko'rsa
   "code": { "concept": { "text": "Qatiq" } }
 }
 ```
-Ishlab chiqaruvchi va ishlab chiqarilgan sana HL7 [manufacturingBatch](https://hl7.org/fhir/extensions/StructureDefinition-medication-manufacturingBatch.html) kengaytmasida yuboriladi. Manba tizimda faqat ishlab chiqaruvchi nomi bo'lsa, uni `valueReference.display` da yuboring va Organization resursini yaratmang; ishlab chiqaruvchi tashkilot sifatida ma'lum bo'lsa, uning [UZ Core Organization](StructureDefinition-uz-core-organization.html) resursiga havola qiling. `status` va `category` HL7 kodlaridan foydalanadi, ularning o'zbekcha va ruscha ko'rsatiladigan nomlari DHP qo'shimchalaridan olinadi, shuning uchun `display` ni ko'rsatmaslik mumkin. Namunaning og'irligi yoki hajmi bu yerdagi `quantity` da emas, Specimen resursining `collection.quantity` sida qayd etiladi, Specimen resursining `type` i esa modda kodi emas, balki HL7 v2 0487-jadvalidagi `EFOD` (Environmental, Food) kabi namuna turidir.
+Ishlab chiqaruvchi va ishlab chiqarilgan sana HL7 [manufacturingBatch](https://hl7.org/fhir/extensions/StructureDefinition-medication-manufacturingBatch.html) kengaytmasida yuboriladi. Ishlab chiqaruvchi nomini `additionalInformation` da matn ko'rinishida yuboring, bu satrga boshqa hech narsa qo'shmang va u uchun Organization resursini yaratmang. `status` va `category` HL7 kodlaridan foydalanadi, ularning o'zbekcha va ruscha ko'rsatiladigan nomlari DHP qo'shimchalaridan olinadi, shuning uchun `display` ni ko'rsatmaslik mumkin. Namunaning og'irligi yoki hajmi bu yerdagi `quantity` da emas, Specimen resursining `collection.quantity` sida qayd etiladi, Specimen resursining `type` i esa modda kodi emas, balki HL7 v2 0487-jadvalidagi `EFOD` (Environmental, Food) kabi namuna turidir.
 
 #### Namuna raqami {#identifier-slices}
 

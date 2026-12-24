@@ -1,3 +1,9 @@
+### В разработке
+
+#### Несовместимые изменения
+
+[UZ Core Substance](StructureDefinition-uz-core-substance.html) теперь принимает наименование производителя текстом в `additionalInformation` расширения `manufacturingBatch` вместо ссылки в `assignedManufacturer`. Перенесите наименование из `valueReference.display` в `valueString`, как в [примере пробы йогурта](Substance-example-substance-food-sample.html).
+
 ### Версия 0.16.0
 
 #### Добавлено

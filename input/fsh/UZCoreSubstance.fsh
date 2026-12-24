@@ -23,9 +23,8 @@ Description: "Uzbekistan Core Substance profile, used to record a substance or a
 
 * extension contains $medication-manufacturingBatch named manufacturingBatch 0..1 MS
 * extension[manufacturingBatch] ^short = "Manufacturer and manufacturing date of the product batch"
-* extension[manufacturingBatch].extension[assignedManufacturer] MS
-* extension[manufacturingBatch].extension[assignedManufacturer] ^short = "Manufacturer of the product; its name may be sent in valueReference.display alone"
-* extension[manufacturingBatch].extension[assignedManufacturer].valueReference only Reference(UZCoreOrganization)
+* extension[manufacturingBatch].extension[additionalInformation] MS
+* extension[manufacturingBatch].extension[additionalInformation] ^short = "Name of the manufacturer of the product, as text"
 * extension[manufacturingBatch].extension[manufacturingDate] MS
 * extension[manufacturingBatch].extension[manufacturingDate] ^short = "Date the product was manufactured"
 
@@ -62,7 +61,7 @@ Usage: #example
   * system = $sanitary-sample-number
   * value = "247-1"
 * extension[manufacturingBatch]
-  * extension[assignedManufacturer].valueReference.display = "\"Musaffo sut\" MChJ"
+  * extension[additionalInformation].valueString = "\"Musaffo sut\" MChJ"
   * extension[manufacturingDate].valueDateTime = "2026-11-20"
 * instance = true
 * status = #active

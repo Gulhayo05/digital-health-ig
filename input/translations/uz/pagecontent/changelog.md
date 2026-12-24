@@ -1,3 +1,9 @@
+### Ishlab chiqilmoqda
+
+#### Buzuvchi o'zgarishlar
+
+[UZ Core Substance](StructureDefinition-uz-core-substance.html) endi ishlab chiqaruvchi nomini `assignedManufacturer` dagi havola o'rniga `manufacturingBatch` kengaytmasining `additionalInformation` qismida matn sifatida qabul qiladi. Nomni `valueReference.display` dan `valueString` ga ko'chiring, [qatiq namunasi misolidagi](Substance-example-substance-food-sample.html) kabi.
+
 ### Versiya 0.16.0
 
 #### Qo'shildi

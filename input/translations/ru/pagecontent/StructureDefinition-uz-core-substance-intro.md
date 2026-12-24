@@ -50,7 +50,7 @@ UZ Core Substance фиксирует вещество или конкретну�
     {
       "url": "http://hl7.org/fhir/StructureDefinition/medication-manufacturingBatch",
       "extension": [
-        { "url": "assignedManufacturer", "valueReference": { "display": "\"Musaffo sut\" MChJ" } },
+        { "url": "additionalInformation", "valueString": "\"Musaffo sut\" MChJ" },
         { "url": "manufacturingDate", "valueDateTime": "2026-11-20" }
       ]
     }
@@ -63,7 +63,7 @@ UZ Core Substance фиксирует вещество или конкретну�
   "code": { "concept": { "text": "Qatiq" } }
 }
 ```
-Производитель и дата изготовления передаются в расширении HL7 [manufacturingBatch](https://hl7.org/fhir/extensions/StructureDefinition-medication-manufacturingBatch.html). Если в системе-источнике есть только наименование производителя, передайте его в `valueReference.display` и не создавайте ресурс Organization; если производитель известен как организация, сошлитесь на его [UZ Core Organization](StructureDefinition-uz-core-organization.html). `status` и `category` используют коды HL7, узбекские и русские отображаемые названия которых берутся из дополнений DHP, поэтому `display` можно не указывать. Вес или объём пробы фиксируется в `collection.quantity` ресурса Specimen, а не в `quantity` здесь, а `type` ресурса Specimen - это тип образца, например `EFOD` (Environmental, Food) из таблицы HL7 v2 0487, а не код вещества.
+Производитель и дата изготовления передаются в расширении HL7 [manufacturingBatch](https://hl7.org/fhir/extensions/StructureDefinition-medication-manufacturingBatch.html). Передавайте наименование производителя текстом в `additionalInformation`, не добавляя в эту строку ничего другого, и не создавайте для него ресурс Organization. `status` и `category` используют коды HL7, узбекские и русские отображаемые названия которых берутся из дополнений DHP, поэтому `display` можно не указывать. Вес или объём пробы фиксируется в `collection.quantity` ресурса Specimen, а не в `quantity` здесь, а `type` ресурса Specimen - это тип образца, например `EFOD` (Environmental, Food) из таблицы HL7 v2 0487, а не код вещества.
 
 #### Номер пробы {#identifier-slices}
 

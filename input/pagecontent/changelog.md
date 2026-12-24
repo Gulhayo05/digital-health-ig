@@ -1,3 +1,9 @@
+### In development
+
+#### Breaking changes
+
+[UZ Core Substance](StructureDefinition-uz-core-substance.html) now takes the manufacturer's name as text in `additionalInformation` of the `manufacturingBatch` extension, instead of a reference in `assignedManufacturer`. Move the name from `valueReference.display` to `valueString`, as in the [yogurt sample](Substance-example-substance-food-sample.html).
+
 ### Version 0.16.0
 
 #### Added
